@@ -1,0 +1,6 @@
+{
+  "name": "Bangsal 404",
+  "description": "Game horror survival 3D dengan pencahayaan malam, PBR texture, volumetric light, simulasi kain, audio spasial, NPC pengintai, dan jump scare realistis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
